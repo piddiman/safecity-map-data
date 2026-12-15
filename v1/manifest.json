@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "generated": "2026-12-15T08:20:31Z",
+  "files": {
+    "washrooms": {
+      "count": 4518,
+      "bytes": 1342565,
+      "osm_base": "2026-12-14T21:21:21Z"
+    },
+    "essentials": {
+      "count": 1269,
+      "bytes": 288937,
+      "osm_base": "2026-12-14T21:21:21Z"
+    }
+  }
+}

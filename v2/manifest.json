@@ -1,0 +1,4650 @@
+{
+ "version": 2,
+ "generated": "2026-12-15T08:20:31Z",
+ "osm_base": "2026-12-14T21:21:21Z",
+ "tile": {
+  "lat": 0.25,
+  "lon": 0.5
+ },
+ "bounds": [
+  48.3127508,
+  -141.00198,
+  60.3525047,
+  -114.0653538
+ ],
+ "tiles": {
+  "193_-229": {
+   "hours": 51
+  },
+  "193_-232": {
+   "hours": 16
+  },
+  "193_-234": {
+   "hours": 21
+  },
+  "193_-235": {
+   "hours": 2
+  },
+  "193_-236": {
+   "hours": 1
+  },
+  "193_-237": {
+   "hours": 1
+  },
+  "193_-239": {
+   "hours": 2
+  },
+  "193_-240": {
+   "hours": 37
+  },
+  "193_-241": {
+   "hours": 6
+  },
+  "193_-242": {
+   "hours": 1
+  },
+  "193_-244": {
+   "hours": 1
+  },
+  "193_-245": {
+   "hours": 181
+  },
+  "193_-246": {
+   "hours": 28
+  },
+  "193_-247": {
+   "washrooms": 477,
+   "essentials": 162,
+   "explore": 71,
+   "speeds": 4363,
+   "lanes": 158,
+   "hours": 419
+  },
+  "193_-248": {
+   "washrooms": 142,
+   "essentials": 45,
+   "explore": 140,
+   "speeds": 915,
+   "lanes": 36,
+   "hours": 76
+  },
+  "193_-249": {
+   "washrooms": 36,
+   "essentials": 10,
+   "explore": 10,
+   "speeds": 28
+  },
+  "193_-250": {
+   "hours": 1
+  },
+  "194_-230": {
+   "hours": 3
+  },
+  "194_-233": {
+   "hours": 26
+  },
+  "194_-234": {
+   "hours": 1
+  },
+  "194_-235": {
+   "hours": 1
+  },
+  "194_-236": {
+   "hours": 28
+  },
+  "194_-237": {
+   "hours": 3
+  },
+  "194_-238": {
+   "hours": 7
+  },
+  "194_-239": {
+   "hours": 7
+  },
+  "194_-240": {
+   "hours": 1
+  },
+  "194_-243": {
+   "hours": 2
+  },
+  "194_-244": {
+   "hours": 5
+  },
+  "194_-245": {
+   "hours": 83
+  },
+  "194_-246": {
+   "hours": 52
+  },
+  "194_-247": {
+   "washrooms": 140,
+   "essentials": 48,
+   "explore": 43,
+   "speeds": 862,
+   "lanes": 90,
+   "hours": 61
+  },
+  "194_-248": {
+   "washrooms": 81,
+   "essentials": 15,
+   "explore": 35,
+   "speeds": 497,
+   "lanes": 49,
+   "hours": 21
+  },
+  "194_-249": {
+   "washrooms": 33,
+   "essentials": 1,
+   "explore": 19,
+   "speeds": 54
+  },
+  "194_-250": {
+   "washrooms": 14,
+   "explore": 24
+  },
+  "194_-251": {
+   "washrooms": 3
+  },
+  "195_-229": {
+   "explore": 2
+  },
+  "195_-230": {
+   "explore": 1,
+   "hours": 1
+  },
+  "195_-231": {
+   "speeds": 3,
+   "hours": 5
+  },
+  "195_-232": {
+   "explore": 1
+  },
+  "195_-233": {
+   "hours": 1
+  },
+  "195_-234": {
+   "explore": 3,
+   "hours": 1
+  },
+  "195_-235": {
+   "washrooms": 1,
+   "explore": 5,
+   "hours": 2
+  },
+  "195_-236": {
+   "explore": 3,
+   "hours": 3
+  },
+  "195_-237": {
+   "explore": 1,
+   "speeds": 1,
+   "hours": 1
+  },
+  "195_-238": {
+   "speeds": 9,
+   "hours": 3
+  },
+  "195_-239": {
+   "explore": 1,
+   "speeds": 6,
+   "hours": 7
+  },
+  "195_-240": {
+   "explore": 1,
+   "hours": 1
+  },
+  "195_-241": {
+   "explore": 2
+  },
+  "195_-243": {
+   "washrooms": 1,
+   "explore": 4
+  },
+  "195_-244": {
+   "explore": 1
+  },
+  "195_-245": {
+   "speeds": 3,
+   "hours": 251
+  },
+  "195_-246": {
+   "speeds": 1,
+   "hours": 88
+  },
+  "195_-247": {
+   "washrooms": 87,
+   "essentials": 15,
+   "explore": 63,
+   "speeds": 304,
+   "hours": 18
+  },
+  "195_-248": {
+   "washrooms": 152,
+   "essentials": 21,
+   "explore": 83,
+   "speeds": 1229,
+   "lanes": 55,
+   "hours": 85
+  },
+  "195_-249": {
+   "washrooms": 46,
+   "essentials": 3,
+   "explore": 20,
+   "speeds": 145,
+   "lanes": 1,
+   "hours": 7
+  },
+  "195_-250": {
+   "washrooms": 5,
+   "essentials": 2,
+   "explore": 9,
+   "speeds": 42
+  },
+  "195_-251": {
+   "washrooms": 9,
+   "explore": 16,
+   "speeds": 11,
+   "hours": 1
+  },
+  "195_-252": {
+   "washrooms": 29,
+   "essentials": 3,
+   "explore": 17,
+   "speeds": 31,
+   "hours": 3
+  },
+  "196_-229": {
+   "washrooms": 1,
+   "explore": 32
+  },
+  "196_-230": {
+   "washrooms": 1,
+   "explore": 20
+  },
+  "196_-231": {
+   "washrooms": 2,
+   "explore": 1,
+   "speeds": 22
+  },
+  "196_-232": {
+   "explore": 4,
+   "speeds": 5
+  },
+  "196_-233": {
+   "washrooms": 7,
+   "essentials": 1,
+   "explore": 8,
+   "speeds": 88,
+   "hours": 3
+  },
+  "196_-234": {
+   "washrooms": 31,
+   "essentials": 2,
+   "explore": 18,
+   "speeds": 142,
+   "hours": 15
+  },
+  "196_-235": {
+   "washrooms": 10,
+   "explore": 19,
+   "speeds": 52,
+   "hours": 4
+  },
+  "196_-236": {
+   "washrooms": 51,
+   "essentials": 10,
+   "explore": 31,
+   "speeds": 84,
+   "lanes": 7,
+   "hours": 31
+  },
+  "196_-237": {
+   "washrooms": 46,
+   "essentials": 5,
+   "explore": 7,
+   "speeds": 65,
+   "lanes": 1,
+   "hours": 12
+  },
+  "196_-238": {
+   "washrooms": 27,
+   "essentials": 9,
+   "explore": 6,
+   "speeds": 81,
+   "lanes": 2,
+   "hours": 3
+  },
+  "196_-239": {
+   "washrooms": 35,
+   "essentials": 3,
+   "explore": 11,
+   "speeds": 95,
+   "lanes": 3,
+   "hours": 16
+  },
+  "196_-240": {
+   "washrooms": 31,
+   "essentials": 4,
+   "explore": 15,
+   "speeds": 128,
+   "lanes": 8,
+   "hours": 20
+  },
+  "196_-241": {
+   "washrooms": 3,
+   "explore": 21,
+   "speeds": 1
+  },
+  "196_-242": {
+   "washrooms": 67,
+   "essentials": 31,
+   "explore": 38,
+   "speeds": 87,
+   "lanes": 3
+  },
+  "196_-243": {
+   "washrooms": 33,
+   "essentials": 13,
+   "explore": 50,
+   "speeds": 16
+  },
+  "196_-244": {
+   "washrooms": 218,
+   "essentials": 51,
+   "explore": 99,
+   "speeds": 286,
+   "lanes": 94,
+   "hours": 150
+  },
+  "196_-245": {
+   "washrooms": 532,
+   "essentials": 109,
+   "explore": 126,
+   "speeds": 2737,
+   "lanes": 684,
+   "hours": 345
+  },
+  "196_-246": {
+   "washrooms": 1570,
+   "essentials": 362,
+   "explore": 93,
+   "speeds": 11453,
+   "lanes": 4097,
+   "hours": 1361
+  },
+  "196_-247": {
+   "washrooms": 988,
+   "essentials": 296,
+   "explore": 43,
+   "speeds": 6512,
+   "lanes": 1432,
+   "hours": 739
+  },
+  "196_-248": {
+   "washrooms": 182,
+   "essentials": 35,
+   "explore": 22,
+   "speeds": 1162,
+   "lanes": 109,
+   "hours": 87
+  },
+  "196_-249": {
+   "washrooms": 74,
+   "essentials": 17,
+   "explore": 32,
+   "speeds": 537,
+   "lanes": 41,
+   "hours": 99
+  },
+  "196_-250": {
+   "washrooms": 31,
+   "essentials": 6,
+   "explore": 46,
+   "speeds": 37,
+   "lanes": 2,
+   "hours": 10
+  },
+  "196_-251": {
+   "washrooms": 7,
+   "essentials": 3,
+   "explore": 53
+  },
+  "196_-252": {
+   "washrooms": 66,
+   "essentials": 29,
+   "explore": 43,
+   "speeds": 48,
+   "hours": 5
+  },
+  "197_-229": {
+   "explore": 11
+  },
+  "197_-230": {
+   "explore": 29
+  },
+  "197_-231": {
+   "washrooms": 5,
+   "explore": 14,
+   "speeds": 78,
+   "hours": 3
+  },
+  "197_-232": {
+   "washrooms": 10,
+   "essentials": 10,
+   "explore": 5,
+   "speeds": 25,
+   "lanes": 2,
+   "hours": 1
+  },
+  "197_-233": {
+   "explore": 11
+  },
+  "197_-234": {
+   "explore": 11,
+   "speeds": 6
+  },
+  "197_-235": {
+   "washrooms": 40,
+   "essentials": 4,
+   "explore": 32,
+   "speeds": 68,
+   "lanes": 6,
+   "hours": 20
+  },
+  "197_-236": {
+   "washrooms": 38,
+   "essentials": 5,
+   "explore": 23,
+   "speeds": 205,
+   "lanes": 10,
+   "hours": 31
+  },
+  "197_-237": {
+   "washrooms": 2,
+   "explore": 9,
+   "speeds": 2
+  },
+  "197_-238": {
+   "washrooms": 1,
+   "explore": 6
+  },
+  "197_-239": {
+   "washrooms": 3,
+   "explore": 6,
+   "speeds": 17,
+   "hours": 1
+  },
+  "197_-240": {
+   "washrooms": 80,
+   "essentials": 11,
+   "explore": 17,
+   "speeds": 485,
+   "lanes": 57,
+   "hours": 82
+  },
+  "197_-241": {
+   "washrooms": 16,
+   "explore": 16,
+   "speeds": 61,
+   "lanes": 8,
+   "hours": 1
+  },
+  "197_-242": {
+   "washrooms": 19,
+   "essentials": 2,
+   "explore": 18,
+   "speeds": 108,
+   "lanes": 3,
+   "hours": 8
+  },
+  "197_-243": {
+   "washrooms": 62,
+   "essentials": 9,
+   "explore": 48,
+   "speeds": 226,
+   "lanes": 19,
+   "hours": 19
+  },
+  "197_-244": {
+   "washrooms": 85,
+   "essentials": 20,
+   "explore": 58,
+   "speeds": 66,
+   "lanes": 5,
+   "hours": 6
+  },
+  "197_-245": {
+   "washrooms": 102,
+   "essentials": 42,
+   "explore": 76,
+   "speeds": 35
+  },
+  "197_-246": {
+   "washrooms": 420,
+   "essentials": 134,
+   "explore": 192,
+   "speeds": 1794,
+   "lanes": 856,
+   "hours": 302
+  },
+  "197_-247": {
+   "washrooms": 1481,
+   "essentials": 432,
+   "explore": 310,
+   "speeds": 6277,
+   "lanes": 1444,
+   "hours": 1076
+  },
+  "197_-248": {
+   "washrooms": 62,
+   "essentials": 17,
+   "explore": 23,
+   "speeds": 141,
+   "lanes": 16,
+   "hours": 32
+  },
+  "197_-249": {
+   "washrooms": 97,
+   "essentials": 24,
+   "explore": 30,
+   "speeds": 333,
+   "lanes": 38,
+   "hours": 47
+  },
+  "197_-250": {
+   "washrooms": 93,
+   "essentials": 21,
+   "explore": 65,
+   "speeds": 191,
+   "lanes": 5,
+   "hours": 29
+  },
+  "197_-251": {
+   "washrooms": 8,
+   "explore": 23,
+   "speeds": 3
+  },
+  "197_-252": {
+   "washrooms": 3,
+   "explore": 41
+  },
+  "197_-253": {
+   "washrooms": 5,
+   "explore": 7,
+   "hours": 1
+  },
+  "198_-229": {
+   "hours": 17
+  },
+  "198_-230": {
+   "washrooms": 9,
+   "essentials": 2,
+   "explore": 34,
+   "speeds": 69,
+   "lanes": 2,
+   "hours": 11
+  },
+  "198_-231": {
+   "washrooms": 11,
+   "essentials": 1,
+   "explore": 43,
+   "speeds": 31,
+   "hours": 15
+  },
+  "198_-232": {
+   "washrooms": 61,
+   "essentials": 4,
+   "explore": 15,
+   "speeds": 114,
+   "lanes": 2,
+   "hours": 54
+  },
+  "198_-233": {
+   "washrooms": 4,
+   "explore": 17,
+   "speeds": 2
+  },
+  "198_-234": {
+   "washrooms": 12,
+   "essentials": 1,
+   "explore": 21,
+   "speeds": 28,
+   "hours": 3
+  },
+  "198_-235": {
+   "washrooms": 17,
+   "essentials": 6,
+   "explore": 31,
+   "speeds": 27,
+   "hours": 5
+  },
+  "198_-236": {
+   "washrooms": 6,
+   "explore": 14,
+   "speeds": 18,
+   "hours": 2
+  },
+  "198_-237": {
+   "explore": 5
+  },
+  "198_-238": {
+   "washrooms": 3,
+   "explore": 9,
+   "speeds": 23
+  },
+  "198_-239": {
+   "explore": 12,
+   "speeds": 5
+  },
+  "198_-240": {
+   "washrooms": 69,
+   "essentials": 25,
+   "explore": 31,
+   "speeds": 245,
+   "lanes": 56,
+   "hours": 19
+  },
+  "198_-241": {
+   "washrooms": 4,
+   "speeds": 33
+  },
+  "198_-242": {
+   "washrooms": 18,
+   "explore": 14,
+   "speeds": 23,
+   "hours": 1
+  },
+  "198_-243": {
+   "washrooms": 23,
+   "essentials": 4,
+   "explore": 61,
+   "speeds": 89,
+   "lanes": 6,
+   "hours": 2
+  },
+  "198_-244": {
+   "washrooms": 9,
+   "explore": 8
+  },
+  "198_-245": {
+   "washrooms": 1,
+   "explore": 15
+  },
+  "198_-246": {
+   "washrooms": 3,
+   "explore": 46
+  },
+  "198_-247": {
+   "washrooms": 90,
+   "essentials": 15,
+   "explore": 146,
+   "speeds": 178,
+   "lanes": 20,
+   "hours": 40
+  },
+  "198_-248": {
+   "washrooms": 21,
+   "essentials": 6,
+   "explore": 29,
+   "speeds": 4,
+   "hours": 1
+  },
+  "198_-249": {
+   "washrooms": 10,
+   "essentials": 1,
+   "explore": 21,
+   "speeds": 4,
+   "hours": 3
+  },
+  "198_-250": {
+   "washrooms": 146,
+   "essentials": 25,
+   "explore": 27,
+   "speeds": 433,
+   "lanes": 14,
+   "hours": 89
+  },
+  "198_-251": {
+   "washrooms": 39,
+   "essentials": 2,
+   "explore": 57,
+   "speeds": 254,
+   "lanes": 12,
+   "hours": 4
+  },
+  "198_-252": {
+   "washrooms": 19,
+   "essentials": 3,
+   "explore": 54,
+   "speeds": 14
+  },
+  "198_-253": {
+   "explore": 26,
+   "speeds": 6
+  },
+  "198_-254": {
+   "washrooms": 2,
+   "explore": 9,
+   "speeds": 2
+  },
+  "199_-230": {
+   "explore": 36,
+   "speeds": 36
+  },
+  "199_-231": {
+   "washrooms": 3,
+   "explore": 58
+  },
+  "199_-232": {
+   "washrooms": 13,
+   "explore": 12,
+   "speeds": 7,
+   "hours": 1
+  },
+  "199_-233": {
+   "explore": 12
+  },
+  "199_-234": {
+   "washrooms": 12,
+   "explore": 22,
+   "speeds": 34,
+   "hours": 2
+  },
+  "199_-235": {
+   "washrooms": 15,
+   "explore": 64,
+   "hours": 3
+  },
+  "199_-236": {
+   "washrooms": 7,
+   "explore": 42
+  },
+  "199_-237": {
+   "washrooms": 4,
+   "explore": 9,
+   "speeds": 1,
+   "hours": 1
+  },
+  "199_-238": {
+   "washrooms": 2,
+   "explore": 5,
+   "speeds": 2
+  },
+  "199_-239": {
+   "washrooms": 203,
+   "essentials": 17,
+   "explore": 27,
+   "speeds": 554,
+   "lanes": 136,
+   "hours": 295
+  },
+  "199_-240": {
+   "washrooms": 97,
+   "essentials": 6,
+   "explore": 28,
+   "speeds": 297,
+   "lanes": 59,
+   "hours": 63
+  },
+  "199_-241": {
+   "washrooms": 3,
+   "explore": 4,
+   "speeds": 38,
+   "lanes": 2
+  },
+  "199_-242": {
+   "washrooms": 10,
+   "explore": 2,
+   "speeds": 95,
+   "lanes": 2
+  },
+  "199_-243": {
+   "washrooms": 13,
+   "explore": 12,
+   "speeds": 65,
+   "hours": 2
+  },
+  "199_-244": {
+   "washrooms": 3,
+   "explore": 13,
+   "speeds": 1,
+   "hours": 1
+  },
+  "199_-245": {
+   "explore": 12,
+   "speeds": 2
+  },
+  "199_-246": {
+   "washrooms": 8,
+   "explore": 50
+  },
+  "199_-247": {
+   "washrooms": 59,
+   "essentials": 20,
+   "explore": 78,
+   "speeds": 90,
+   "lanes": 7
+  },
+  "199_-248": {
+   "washrooms": 1,
+   "explore": 22
+  },
+  "199_-249": {
+   "washrooms": 14,
+   "explore": 27,
+   "speeds": 15
+  },
+  "199_-250": {
+   "washrooms": 48,
+   "essentials": 4,
+   "explore": 12,
+   "speeds": 59,
+   "hours": 20
+  },
+  "199_-251": {
+   "washrooms": 45,
+   "essentials": 15,
+   "explore": 17,
+   "speeds": 308,
+   "lanes": 8,
+   "hours": 16
+  },
+  "199_-252": {
+   "washrooms": 15,
+   "essentials": 2,
+   "explore": 48,
+   "speeds": 45
+  },
+  "199_-253": {
+   "washrooms": 3,
+   "essentials": 1,
+   "explore": 26,
+   "speeds": 10,
+   "hours": 2
+  },
+  "199_-254": {
+   "washrooms": 7,
+   "explore": 18,
+   "speeds": 13,
+   "hours": 2
+  },
+  "199_-255": {
+   "washrooms": 1,
+   "essentials": 1,
+   "explore": 9
+  },
+  "200_-230": {
+   "washrooms": 2,
+   "explore": 36,
+   "speeds": 93,
+   "hours": 3
+  },
+  "200_-231": {
+   "explore": 43
+  },
+  "200_-232": {
+   "washrooms": 4,
+   "explore": 11,
+   "speeds": 4,
+   "hours": 1
+  },
+  "200_-233": {
+   "explore": 1
+  },
+  "200_-234": {
+   "washrooms": 5,
+   "explore": 31,
+   "speeds": 2,
+   "hours": 1
+  },
+  "200_-235": {
+   "washrooms": 8,
+   "explore": 16,
+   "speeds": 1
+  },
+  "200_-236": {
+   "washrooms": 29,
+   "essentials": 4,
+   "explore": 14,
+   "hours": 3
+  },
+  "200_-237": {
+   "washrooms": 3,
+   "explore": 12
+  },
+  "200_-238": {
+   "washrooms": 9,
+   "explore": 4,
+   "speeds": 5,
+   "hours": 4
+  },
+  "200_-239": {
+   "washrooms": 58,
+   "essentials": 6,
+   "explore": 22,
+   "speeds": 253,
+   "lanes": 39,
+   "hours": 19
+  },
+  "200_-240": {
+   "explore": 9,
+   "speeds": 18
+  },
+  "200_-241": {
+   "explore": 2,
+   "speeds": 29,
+   "hours": 1
+  },
+  "200_-242": {
+   "washrooms": 49,
+   "essentials": 2,
+   "explore": 11,
+   "speeds": 108,
+   "lanes": 4,
+   "hours": 19
+  },
+  "200_-243": {
+   "explore": 6,
+   "speeds": 8
+  },
+  "200_-244": {
+   "washrooms": 8,
+   "essentials": 1,
+   "explore": 27,
+   "speeds": 32
+  },
+  "200_-245": {
+   "washrooms": 4,
+   "explore": 39
+  },
+  "200_-246": {
+   "washrooms": 73,
+   "essentials": 17,
+   "explore": 82,
+   "speeds": 294,
+   "lanes": 49,
+   "hours": 24
+  },
+  "200_-247": {
+   "washrooms": 38,
+   "essentials": 1,
+   "explore": 51,
+   "speeds": 85,
+   "lanes": 4,
+   "hours": 1
+  },
+  "200_-248": {
+   "washrooms": 2,
+   "explore": 25
+  },
+  "200_-249": {
+   "washrooms": 1,
+   "explore": 44
+  },
+  "200_-250": {
+   "washrooms": 15,
+   "explore": 17,
+   "speeds": 2,
+   "hours": 2
+  },
+  "200_-251": {
+   "washrooms": 89,
+   "essentials": 16,
+   "explore": 32,
+   "speeds": 202,
+   "lanes": 8,
+   "hours": 50
+  },
+  "200_-252": {
+   "washrooms": 4,
+   "explore": 2,
+   "speeds": 14
+  },
+  "200_-253": {
+   "washrooms": 1,
+   "explore": 35,
+   "speeds": 19
+  },
+  "200_-254": {
+   "washrooms": 5,
+   "explore": 34,
+   "speeds": 63,
+   "hours": 1
+  },
+  "200_-255": {
+   "explore": 10
+  },
+  "200_-256": {
+   "explore": 8
+  },
+  "201_-230": {
+   "explore": 42
+  },
+  "201_-231": {
+   "explore": 80
+  },
+  "201_-232": {
+   "washrooms": 11,
+   "explore": 16,
+   "speeds": 17,
+   "hours": 4
+  },
+  "201_-233": {
+   "washrooms": 3,
+   "explore": 25,
+   "speeds": 6
+  },
+  "201_-234": {
+   "explore": 42
+  },
+  "201_-235": {
+   "explore": 15
+  },
+  "201_-236": {
+   "washrooms": 2,
+   "explore": 18,
+   "speeds": 1
+  },
+  "201_-237": {
+   "explore": 19
+  },
+  "201_-238": {
+   "washrooms": 3,
+   "explore": 2
+  },
+  "201_-239": {
+   "washrooms": 91,
+   "essentials": 5,
+   "explore": 22,
+   "speeds": 220,
+   "lanes": 35,
+   "hours": 117
+  },
+  "201_-240": {
+   "explore": 4,
+   "speeds": 12,
+   "hours": 1
+  },
+  "201_-241": {
+   "washrooms": 10,
+   "explore": 4,
+   "speeds": 9
+  },
+  "201_-242": {
+   "washrooms": 22,
+   "essentials": 7,
+   "explore": 9,
+   "speeds": 87,
+   "lanes": 4,
+   "hours": 4
+  },
+  "201_-243": {
+   "washrooms": 6,
+   "explore": 6,
+   "speeds": 27,
+   "hours": 1
+  },
+  "201_-244": {
+   "washrooms": 14,
+   "essentials": 9,
+   "explore": 16,
+   "speeds": 17,
+   "hours": 2
+  },
+  "201_-245": {
+   "washrooms": 11,
+   "explore": 40,
+   "speeds": 16
+  },
+  "201_-246": {
+   "washrooms": 38,
+   "essentials": 4,
+   "explore": 54,
+   "speeds": 64,
+   "lanes": 2,
+   "hours": 4
+  },
+  "201_-247": {
+   "explore": 17
+  },
+  "201_-248": {
+   "explore": 32
+  },
+  "201_-249": {
+   "explore": 15
+  },
+  "201_-250": {
+   "explore": 24
+  },
+  "201_-251": {
+   "explore": 14
+  },
+  "201_-252": {
+   "washrooms": 6,
+   "essentials": 2,
+   "explore": 29,
+   "speeds": 34,
+   "hours": 2
+  },
+  "201_-253": {
+   "washrooms": 5,
+   "essentials": 4,
+   "explore": 15,
+   "speeds": 7
+  },
+  "201_-254": {
+   "washrooms": 4,
+   "explore": 14,
+   "speeds": 30
+  },
+  "201_-255": {
+   "washrooms": 2,
+   "essentials": 1,
+   "explore": 10,
+   "hours": 1
+  },
+  "201_-256": {
+   "explore": 13
+  },
+  "201_-257": {
+   "explore": 3
+  },
+  "202_-229": {
+   "hours": 14
+  },
+  "202_-230": {
+   "explore": 2
+  },
+  "202_-231": {
+   "washrooms": 1,
+   "explore": 87
+  },
+  "202_-232": {
+   "washrooms": 10,
+   "explore": 35,
+   "speeds": 1,
+   "hours": 1
+  },
+  "202_-233": {
+   "washrooms": 35,
+   "essentials": 1,
+   "explore": 38,
+   "speeds": 14,
+   "hours": 17
+  },
+  "202_-234": {
+   "washrooms": 4,
+   "explore": 57
+  },
+  "202_-235": {
+   "explore": 18
+  },
+  "202_-236": {
+   "washrooms": 3,
+   "explore": 7
+  },
+  "202_-237": {
+   "explore": 16
+  },
+  "202_-238": {
+   "washrooms": 1,
+   "explore": 4,
+   "speeds": 1
+  },
+  "202_-239": {
+   "washrooms": 69,
+   "essentials": 5,
+   "explore": 37,
+   "speeds": 211,
+   "lanes": 38,
+   "hours": 42
+  },
+  "202_-240": {
+   "washrooms": 5,
+   "explore": 6,
+   "speeds": 73,
+   "lanes": 8,
+   "hours": 5
+  },
+  "202_-241": {
+   "washrooms": 223,
+   "essentials": 34,
+   "explore": 76,
+   "speeds": 954,
+   "lanes": 276,
+   "hours": 187
+  },
+  "202_-242": {
+   "washrooms": 11,
+   "explore": 10,
+   "speeds": 27,
+   "lanes": 1,
+   "hours": 1
+  },
+  "202_-243": {
+   "washrooms": 12,
+   "essentials": 1,
+   "explore": 13,
+   "speeds": 29,
+   "lanes": 1,
+   "hours": 3
+  },
+  "202_-244": {
+   "washrooms": 17,
+   "essentials": 4,
+   "explore": 17,
+   "speeds": 16,
+   "lanes": 6,
+   "hours": 8
+  },
+  "202_-245": {
+   "washrooms": 3,
+   "explore": 23,
+   "speeds": 14,
+   "hours": 1
+  },
+  "202_-246": {
+   "washrooms": 16,
+   "essentials": 5,
+   "explore": 52,
+   "speeds": 2
+  },
+  "202_-247": {
+   "washrooms": 7,
+   "explore": 36
+  },
+  "202_-248": {
+   "explore": 31
+  },
+  "202_-249": {
+   "explore": 10
+  },
+  "202_-250": {
+   "explore": 5
+  },
+  "202_-251": {
+   "explore": 11
+  },
+  "202_-252": {
+   "explore": 26
+  },
+  "202_-253": {
+   "essentials": 1,
+   "explore": 17,
+   "hours": 1
+  },
+  "202_-254": {
+   "washrooms": 10,
+   "essentials": 9,
+   "explore": 10,
+   "speeds": 6,
+   "hours": 2
+  },
+  "202_-255": {
+   "washrooms": 36,
+   "essentials": 4,
+   "explore": 12,
+   "speeds": 48,
+   "hours": 15
+  },
+  "202_-256": {
+   "washrooms": 2,
+   "explore": 3,
+   "speeds": 41,
+   "hours": 1
+  },
+  "202_-257": {
+   "washrooms": 15,
+   "essentials": 4,
+   "explore": 5,
+   "hours": 1
+  },
+  "203_-229": {
+   "hours": 373
+  },
+  "203_-230": {
+   "hours": 5
+  },
+  "203_-231": {
+   "explore": 3,
+   "hours": 1
+  },
+  "203_-232": {
+   "washrooms": 2,
+   "explore": 86,
+   "speeds": 1
+  },
+  "203_-233": {
+   "washrooms": 2,
+   "explore": 20,
+   "speeds": 1,
+   "hours": 1
+  },
+  "203_-234": {
+   "explore": 20
+  },
+  "203_-235": {
+   "explore": 61
+  },
+  "203_-236": {
+   "explore": 25
+  },
+  "203_-237": {
+   "washrooms": 21,
+   "essentials": 4,
+   "explore": 24,
+   "speeds": 58,
+   "lanes": 5,
+   "hours": 2
+  },
+  "203_-238": {
+   "washrooms": 17,
+   "explore": 10,
+   "speeds": 139,
+   "lanes": 17,
+   "hours": 11
+  },
+  "203_-239": {
+   "washrooms": 28,
+   "essentials": 1,
+   "explore": 16,
+   "speeds": 116,
+   "lanes": 8,
+   "hours": 10
+  },
+  "203_-240": {
+   "washrooms": 25,
+   "essentials": 2,
+   "explore": 19,
+   "speeds": 74,
+   "hours": 5
+  },
+  "203_-241": {
+   "washrooms": 29,
+   "essentials": 1,
+   "explore": 12,
+   "speeds": 327,
+   "lanes": 14,
+   "hours": 1
+  },
+  "203_-242": {
+   "washrooms": 9,
+   "explore": 11,
+   "speeds": 19,
+   "hours": 1
+  },
+  "203_-243": {
+   "washrooms": 12,
+   "explore": 7,
+   "speeds": 46,
+   "lanes": 9,
+   "hours": 3
+  },
+  "203_-244": {
+   "washrooms": 3,
+   "explore": 14,
+   "speeds": 12
+  },
+  "203_-245": {
+   "explore": 10
+  },
+  "203_-246": {
+   "washrooms": 4,
+   "explore": 21,
+   "speeds": 2,
+   "hours": 1
+  },
+  "203_-247": {
+   "explore": 23
+  },
+  "203_-248": {
+   "explore": 28
+  },
+  "203_-249": {
+   "explore": 20
+  },
+  "203_-250": {
+   "explore": 11
+  },
+  "203_-251": {
+   "explore": 5
+  },
+  "203_-252": {
+   "explore": 13
+  },
+  "203_-253": {
+   "explore": 15
+  },
+  "203_-254": {
+   "essentials": 6,
+   "explore": 29
+  },
+  "203_-255": {
+   "essentials": 3,
+   "explore": 16
+  },
+  "203_-256": {
+   "washrooms": 2,
+   "essentials": 4,
+   "explore": 4
+  },
+  "203_-257": {
+   "washrooms": 7,
+   "essentials": 6,
+   "explore": 5
+  },
+  "204_-229": {
+   "hours": 1017
+  },
+  "204_-230": {
+   "hours": 4
+  },
+  "204_-231": {
+   "hours": 37
+  },
+  "204_-232": {
+   "washrooms": 5,
+   "explore": 30,
+   "hours": 31
+  },
+  "204_-233": {
+   "washrooms": 8,
+   "essentials": 1,
+   "explore": 73
+  },
+  "204_-234": {
+   "washrooms": 15,
+   "explore": 14,
+   "speeds": 34,
+   "lanes": 4
+  },
+  "204_-235": {
+   "washrooms": 1,
+   "explore": 39
+  },
+  "204_-236": {
+   "washrooms": 7,
+   "explore": 49,
+   "speeds": 38
+  },
+  "204_-237": {
+   "washrooms": 30,
+   "essentials": 3,
+   "explore": 34,
+   "speeds": 68,
+   "lanes": 5,
+   "hours": 14
+  },
+  "204_-238": {
+   "explore": 8,
+   "speeds": 4
+  },
+  "204_-239": {
+   "washrooms": 2,
+   "explore": 12
+  },
+  "204_-240": {
+   "explore": 3
+  },
+  "204_-241": {
+   "washrooms": 10,
+   "essentials": 1,
+   "explore": 10,
+   "speeds": 16,
+   "hours": 5
+  },
+  "204_-242": {
+   "explore": 1
+  },
+  "204_-243": {
+   "washrooms": 1,
+   "explore": 2,
+   "speeds": 3
+  },
+  "204_-244": {
+   "washrooms": 9,
+   "essentials": 1,
+   "explore": 14,
+   "speeds": 24,
+   "hours": 1
+  },
+  "204_-245": {
+   "explore": 4
+  },
+  "204_-246": {
+   "washrooms": 3,
+   "explore": 12
+  },
+  "204_-247": {
+   "explore": 21
+  },
+  "204_-248": {
+   "explore": 28
+  },
+  "204_-249": {
+   "explore": 36
+  },
+  "204_-250": {
+   "explore": 17
+  },
+  "204_-251": {
+   "explore": 18
+  },
+  "204_-252": {
+   "explore": 6
+  },
+  "204_-253": {
+   "explore": 2
+  },
+  "204_-254": {
+   "explore": 6
+  },
+  "204_-255": {
+   "explore": 1
+  },
+  "204_-256": {
+   "explore": 8
+  },
+  "205_-233": {
+   "washrooms": 19,
+   "essentials": 4,
+   "explore": 81,
+   "speeds": 50,
+   "lanes": 1,
+   "hours": 2
+  },
+  "205_-234": {
+   "washrooms": 43,
+   "essentials": 6,
+   "explore": 44,
+   "speeds": 128,
+   "lanes": 10,
+   "hours": 16
+  },
+  "205_-235": {
+   "washrooms": 8,
+   "explore": 27,
+   "speeds": 94,
+   "lanes": 5
+  },
+  "205_-236": {
+   "washrooms": 7,
+   "essentials": 1,
+   "explore": 59,
+   "speeds": 23,
+   "lanes": 4
+  },
+  "205_-237": {
+   "explore": 8,
+   "speeds": 6
+  },
+  "205_-238": {
+   "explore": 2
+  },
+  "205_-239": {
+   "explore": 2
+  },
+  "205_-240": {
+   "explore": 4
+  },
+  "205_-241": {
+   "washrooms": 10,
+   "explore": 5,
+   "speeds": 22,
+   "hours": 1
+  },
+  "205_-242": {
+   "washrooms": 2,
+   "explore": 2,
+   "speeds": 7
+  },
+  "205_-243": {
+   "washrooms": 11,
+   "essentials": 1,
+   "explore": 4,
+   "speeds": 52,
+   "lanes": 4,
+   "hours": 1
+  },
+  "205_-244": {
+   "washrooms": 1,
+   "speeds": 2
+  },
+  "205_-245": {
+   "explore": 2
+  },
+  "205_-246": {
+   "explore": 3
+  },
+  "205_-247": {
+   "explore": 2
+  },
+  "205_-248": {
+   "explore": 4
+  },
+  "205_-249": {
+   "explore": 20
+  },
+  "205_-250": {
+   "explore": 12
+  },
+  "205_-251": {
+   "explore": 116
+  },
+  "205_-252": {
+   "explore": 5
+  },
+  "205_-253": {
+   "explore": 6
+  },
+  "205_-254": {
+   "explore": 1
+  },
+  "205_-255": {
+   "explore": 2
+  },
+  "205_-256": {
+   "explore": 8
+  },
+  "205_-257": {
+   "explore": 1
+  },
+  "206_-229": {
+   "hours": 20
+  },
+  "206_-230": {
+   "hours": 1
+  },
+  "206_-233": {
+   "washrooms": 1,
+   "essentials": 1,
+   "explore": 16
+  },
+  "206_-234": {
+   "washrooms": 3,
+   "explore": 89
+  },
+  "206_-235": {
+   "washrooms": 2,
+   "explore": 14,
+   "speeds": 1
+  },
+  "206_-236": {
+   "washrooms": 1,
+   "explore": 66
+  },
+  "206_-237": {
+   "explore": 7,
+   "speeds": 3
+  },
+  "206_-238": {
+   "explore": 1,
+   "speeds": 3
+  },
+  "206_-239": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 2
+  },
+  "206_-240": {
+   "washrooms": 3,
+   "explore": 6,
+   "speeds": 18,
+   "hours": 1
+  },
+  "206_-241": {
+   "washrooms": 26,
+   "essentials": 3,
+   "explore": 13,
+   "speeds": 39,
+   "hours": 6
+  },
+  "206_-242": {
+   "washrooms": 4,
+   "explore": 2,
+   "speeds": 3
+  },
+  "206_-243": {
+   "washrooms": 28,
+   "essentials": 2,
+   "explore": 3,
+   "speeds": 110,
+   "lanes": 10,
+   "hours": 16
+  },
+  "206_-244": {
+   "washrooms": 1
+  },
+  "206_-245": {
+   "explore": 1
+  },
+  "206_-246": {
+   "explore": 1,
+   "speeds": 1
+  },
+  "206_-247": {
+   "explore": 1,
+   "speeds": 3
+  },
+  "206_-248": {
+   "explore": 2
+  },
+  "206_-249": {
+   "explore": 2
+  },
+  "206_-250": {
+   "explore": 9
+  },
+  "206_-251": {
+   "explore": 24
+  },
+  "206_-253": {
+   "explore": 31
+  },
+  "206_-254": {
+   "explore": 1
+  },
+  "206_-255": {
+   "explore": 1
+  },
+  "206_-256": {
+   "explore": 3,
+   "hours": 1
+  },
+  "206_-257": {
+   "washrooms": 2,
+   "explore": 1
+  },
+  "207_-229": {
+   "hours": 29
+  },
+  "207_-230": {
+   "hours": 13
+  },
+  "207_-234": {
+   "explore": 44
+  },
+  "207_-235": {
+   "explore": 76
+  },
+  "207_-236": {
+   "washrooms": 1,
+   "explore": 26
+  },
+  "207_-237": {
+   "explore": 14
+  },
+  "207_-238": {
+   "explore": 1,
+   "speeds": 5
+  },
+  "207_-239": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 7
+  },
+  "207_-240": {
+   "washrooms": 6,
+   "explore": 14
+  },
+  "207_-241": {
+   "washrooms": 13,
+   "explore": 30
+  },
+  "207_-242": {
+   "washrooms": 2,
+   "explore": 3,
+   "hours": 1
+  },
+  "207_-243": {
+   "washrooms": 7,
+   "explore": 2,
+   "speeds": 10,
+   "lanes": 3,
+   "hours": 1
+  },
+  "207_-244": {
+   "washrooms": 3,
+   "essentials": 1,
+   "speeds": 32,
+   "lanes": 3
+  },
+  "207_-245": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 26,
+   "hours": 1
+  },
+  "207_-246": {
+   "washrooms": 2,
+   "explore": 5,
+   "speeds": 15,
+   "lanes": 1
+  },
+  "207_-247": {
+   "speeds": 14
+  },
+  "207_-248": {
+   "explore": 1
+  },
+  "207_-249": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 4
+  },
+  "207_-250": {
+   "washrooms": 3,
+   "explore": 2,
+   "speeds": 13,
+   "hours": 1
+  },
+  "207_-251": {
+   "explore": 3,
+   "speeds": 1
+  },
+  "207_-252": {
+   "explore": 7
+  },
+  "207_-253": {
+   "explore": 23
+  },
+  "207_-254": {
+   "explore": 3
+  },
+  "207_-257": {
+   "explore": 1
+  },
+  "208_-229": {
+   "hours": 1
+  },
+  "208_-230": {
+   "hours": 1
+  },
+  "208_-235": {
+   "explore": 22
+  },
+  "208_-236": {
+   "explore": 83
+  },
+  "208_-237": {
+   "explore": 13
+  },
+  "208_-238": {
+   "explore": 1,
+   "speeds": 1
+  },
+  "208_-239": {
+   "washrooms": 8,
+   "explore": 9,
+   "speeds": 11,
+   "hours": 1
+  },
+  "208_-240": {
+   "washrooms": 1,
+   "explore": 8
+  },
+  "208_-241": {
+   "washrooms": 14,
+   "essentials": 4,
+   "explore": 26
+  },
+  "208_-242": {
+   "explore": 3
+  },
+  "208_-244": {
+   "washrooms": 2,
+   "speeds": 32,
+   "lanes": 5,
+   "hours": 1
+  },
+  "208_-245": {
+   "washrooms": 28,
+   "essentials": 2,
+   "explore": 2,
+   "speeds": 195,
+   "lanes": 8,
+   "hours": 26
+  },
+  "208_-246": {
+   "explore": 3
+  },
+  "208_-247": {
+   "washrooms": 6,
+   "essentials": 1,
+   "explore": 1,
+   "speeds": 14,
+   "hours": 1
+  },
+  "208_-248": {
+   "explore": 4,
+   "speeds": 9
+  },
+  "208_-249": {
+   "washrooms": 1,
+   "explore": 4,
+   "speeds": 2
+  },
+  "208_-251": {
+   "explore": 2
+  },
+  "208_-252": {
+   "explore": 5
+  },
+  "208_-253": {
+   "washrooms": 3,
+   "explore": 29
+  },
+  "208_-254": {
+   "washrooms": 1,
+   "explore": 5
+  },
+  "208_-255": {
+   "explore": 1
+  },
+  "208_-256": {
+   "explore": 5
+  },
+  "208_-257": {
+   "washrooms": 4,
+   "explore": 4,
+   "speeds": 4,
+   "hours": 2
+  },
+  "208_-263": {
+   "explore": 1
+  },
+  "209_-229": {
+   "hours": 33
+  },
+  "209_-230": {
+   "hours": 23
+  },
+  "209_-236": {
+   "explore": 34
+  },
+  "209_-237": {
+   "explore": 41
+  },
+  "209_-238": {
+   "explore": 4
+  },
+  "209_-239": {
+   "explore": 4,
+   "speeds": 14
+  },
+  "209_-240": {
+   "explore": 6
+  },
+  "209_-241": {
+   "explore": 12
+  },
+  "209_-242": {
+   "explore": 13
+  },
+  "209_-243": {
+   "washrooms": 6,
+   "essentials": 2,
+   "explore": 1,
+   "hours": 1
+  },
+  "209_-244": {
+   "washrooms": 1,
+   "explore": 2,
+   "hours": 1
+  },
+  "209_-245": {
+   "washrooms": 5,
+   "explore": 1,
+   "speeds": 16,
+   "lanes": 2,
+   "hours": 2
+  },
+  "209_-248": {
+   "explore": 3
+  },
+  "209_-249": {
+   "explore": 7
+  },
+  "209_-251": {
+   "washrooms": 2,
+   "speeds": 2
+  },
+  "209_-252": {
+   "washrooms": 1,
+   "explore": 8
+  },
+  "209_-253": {
+   "washrooms": 2,
+   "explore": 22,
+   "speeds": 1
+  },
+  "209_-254": {
+   "washrooms": 7,
+   "explore": 23,
+   "speeds": 5,
+   "hours": 2
+  },
+  "209_-255": {
+   "explore": 3
+  },
+  "209_-256": {
+   "explore": 3,
+   "hours": 1
+  },
+  "209_-257": {
+   "explore": 4
+  },
+  "209_-258": {
+   "explore": 4
+  },
+  "209_-263": {
+   "explore": 1
+  },
+  "210_-229": {
+   "hours": 9
+  },
+  "210_-231": {
+   "hours": 1
+  },
+  "210_-236": {
+   "explore": 7
+  },
+  "210_-237": {
+   "explore": 58
+  },
+  "210_-238": {
+   "explore": 6
+  },
+  "210_-239": {
+   "washrooms": 2,
+   "explore": 6,
+   "speeds": 7
+  },
+  "210_-240": {
+   "explore": 8
+  },
+  "210_-241": {
+   "explore": 4
+  },
+  "210_-242": {
+   "explore": 7
+  },
+  "210_-243": {
+   "explore": 1,
+   "speeds": 1
+  },
+  "210_-244": {
+   "washrooms": 1,
+   "explore": 2,
+   "hours": 1
+  },
+  "210_-245": {
+   "washrooms": 7,
+   "explore": 1,
+   "speeds": 1
+  },
+  "210_-248": {
+   "explore": 1
+  },
+  "210_-249": {
+   "explore": 4
+  },
+  "210_-250": {
+   "explore": 3
+  },
+  "210_-251": {
+   "explore": 9
+  },
+  "210_-252": {
+   "washrooms": 4,
+   "explore": 1
+  },
+  "210_-253": {
+   "washrooms": 1,
+   "explore": 12
+  },
+  "210_-254": {
+   "explore": 3
+  },
+  "210_-257": {
+   "explore": 1
+  },
+  "210_-258": {
+   "explore": 4,
+   "hours": 1
+  },
+  "210_-259": {
+   "explore": 2
+  },
+  "210_-263": {
+   "explore": 1
+  },
+  "210_-265": {
+   "explore": 2
+  },
+  "211_-229": {
+   "hours": 1
+  },
+  "211_-230": {
+   "hours": 3
+  },
+  "211_-237": {
+   "washrooms": 4,
+   "explore": 16,
+   "speeds": 6,
+   "hours": 14
+  },
+  "211_-238": {
+   "washrooms": 3,
+   "explore": 21,
+   "speeds": 16
+  },
+  "211_-239": {
+   "washrooms": 23,
+   "essentials": 2,
+   "explore": 15,
+   "speeds": 33,
+   "hours": 6
+  },
+  "211_-240": {
+   "explore": 10
+  },
+  "211_-241": {
+   "explore": 7
+  },
+  "211_-242": {
+   "washrooms": 1,
+   "explore": 6
+  },
+  "211_-243": {
+   "explore": 5
+  },
+  "211_-244": {
+   "explore": 4
+  },
+  "211_-245": {
+   "washrooms": 23,
+   "essentials": 2,
+   "explore": 2,
+   "speeds": 93,
+   "lanes": 13,
+   "hours": 24
+  },
+  "211_-246": {
+   "washrooms": 4,
+   "speeds": 16,
+   "lanes": 5,
+   "hours": 5
+  },
+  "211_-248": {
+   "washrooms": 1
+  },
+  "211_-249": {
+   "explore": 2
+  },
+  "211_-251": {
+   "explore": 10
+  },
+  "211_-252": {
+   "explore": 1
+  },
+  "211_-253": {
+   "explore": 2
+  },
+  "211_-254": {
+   "explore": 7
+  },
+  "211_-255": {
+   "explore": 5
+  },
+  "211_-257": {
+   "explore": 1
+  },
+  "211_-258": {
+   "explore": 3
+  },
+  "211_-259": {
+   "explore": 2
+  },
+  "212_-229": {
+   "hours": 6
+  },
+  "212_-230": {
+   "hours": 21
+  },
+  "212_-235": {
+   "hours": 1
+  },
+  "212_-238": {
+   "explore": 12
+  },
+  "212_-239": {
+   "washrooms": 12,
+   "essentials": 1,
+   "explore": 31,
+   "speeds": 17
+  },
+  "212_-240": {
+   "washrooms": 1,
+   "explore": 4,
+   "speeds": 12
+  },
+  "212_-241": {
+   "explore": 3,
+   "speeds": 2
+  },
+  "212_-242": {
+   "washrooms": 1,
+   "explore": 9
+  },
+  "212_-243": {
+   "explore": 32
+  },
+  "212_-244": {
+   "washrooms": 13,
+   "explore": 30,
+   "hours": 1
+  },
+  "212_-245": {
+   "washrooms": 6,
+   "explore": 1,
+   "speeds": 26,
+   "lanes": 1,
+   "hours": 1
+  },
+  "212_-246": {
+   "washrooms": 2,
+   "explore": 2,
+   "speeds": 22,
+   "lanes": 6
+  },
+  "212_-248": {
+   "explore": 1
+  },
+  "212_-249": {
+   "explore": 1
+  },
+  "212_-250": {
+   "explore": 3
+  },
+  "212_-251": {
+   "explore": 3
+  },
+  "212_-253": {
+   "explore": 5
+  },
+  "212_-254": {
+   "explore": 15
+  },
+  "212_-255": {
+   "explore": 15
+  },
+  "212_-256": {
+   "explore": 3
+  },
+  "212_-257": {
+   "explore": 1
+  },
+  "212_-258": {
+   "explore": 2
+  },
+  "212_-259": {
+   "essentials": 3,
+   "explore": 2
+  },
+  "212_-260": {
+   "explore": 1
+  },
+  "212_-264": {
+   "washrooms": 6,
+   "essentials": 1,
+   "explore": 4,
+   "hours": 1
+  },
+  "212_-265": {
+   "washrooms": 5,
+   "explore": 12
+  },
+  "212_-266": {
+   "explore": 1
+  },
+  "213_-230": {
+   "hours": 1
+  },
+  "213_-236": {
+   "hours": 26
+  },
+  "213_-239": {
+   "explore": 10
+  },
+  "213_-240": {
+   "explore": 19
+  },
+  "213_-241": {
+   "washrooms": 15,
+   "explore": 16,
+   "speeds": 18,
+   "hours": 2
+  },
+  "213_-242": {
+   "explore": 10,
+   "speeds": 3
+  },
+  "213_-243": {
+   "explore": 7
+  },
+  "213_-245": {
+   "washrooms": 1,
+   "speeds": 1
+  },
+  "213_-246": {
+   "washrooms": 3,
+   "explore": 1,
+   "speeds": 15,
+   "lanes": 3,
+   "hours": 1
+  },
+  "213_-247": {
+   "washrooms": 1
+  },
+  "213_-249": {
+   "explore": 1
+  },
+  "213_-250": {
+   "explore": 2
+  },
+  "213_-251": {
+   "explore": 5
+  },
+  "213_-252": {
+   "explore": 1
+  },
+  "213_-253": {
+   "explore": 7
+  },
+  "213_-254": {
+   "explore": 4
+  },
+  "213_-255": {
+   "explore": 14
+  },
+  "213_-256": {
+   "explore": 2
+  },
+  "213_-257": {
+   "explore": 2
+  },
+  "213_-259": {
+   "explore": 8,
+   "speeds": 1,
+   "hours": 1
+  },
+  "213_-260": {
+   "explore": 4
+  },
+  "213_-261": {
+   "explore": 2
+  },
+  "213_-262": {
+   "explore": 1
+  },
+  "213_-264": {
+   "washrooms": 7,
+   "explore": 7
+  },
+  "213_-265": {
+   "washrooms": 6,
+   "essentials": 2,
+   "explore": 17,
+   "speeds": 2,
+   "hours": 2
+  },
+  "213_-266": {
+   "explore": 2
+  },
+  "214_-229": {
+   "hours": 12
+  },
+  "214_-230": {
+   "hours": 8
+  },
+  "214_-231": {
+   "hours": 3
+  },
+  "214_-232": {
+   "hours": 7
+  },
+  "214_-233": {
+   "hours": 28
+  },
+  "214_-240": {
+   "explore": 12
+  },
+  "214_-241": {
+   "explore": 15
+  },
+  "214_-242": {
+   "explore": 6,
+   "speeds": 3
+  },
+  "214_-243": {
+   "washrooms": 4,
+   "explore": 2,
+   "speeds": 3
+  },
+  "214_-245": {
+   "explore": 1
+  },
+  "214_-246": {
+   "washrooms": 5,
+   "explore": 1,
+   "speeds": 41,
+   "lanes": 15
+  },
+  "214_-247": {
+   "explore": 1
+  },
+  "214_-248": {
+   "washrooms": 3,
+   "speeds": 2
+  },
+  "214_-249": {
+   "explore": 2,
+   "speeds": 1
+  },
+  "214_-250": {
+   "explore": 4,
+   "speeds": 4
+  },
+  "214_-251": {
+   "explore": 4
+  },
+  "214_-252": {
+   "explore": 6
+  },
+  "214_-253": {
+   "explore": 3
+  },
+  "214_-255": {
+   "explore": 13
+  },
+  "214_-256": {
+   "washrooms": 1,
+   "explore": 7
+  },
+  "214_-257": {
+   "explore": 1
+  },
+  "214_-260": {
+   "explore": 6
+  },
+  "214_-261": {
+   "explore": 4
+  },
+  "214_-264": {
+   "washrooms": 3,
+   "essentials": 2,
+   "explore": 2,
+   "hours": 1
+  },
+  "214_-265": {
+   "washrooms": 5,
+   "explore": 4,
+   "hours": 1
+  },
+  "214_-266": {
+   "explore": 6
+  },
+  "215_-229": {
+   "hours": 1
+  },
+  "215_-230": {
+   "hours": 3
+  },
+  "215_-231": {
+   "hours": 3
+  },
+  "215_-234": {
+   "hours": 1
+  },
+  "215_-239": {
+   "hours": 7
+  },
+  "215_-241": {
+   "explore": 20
+  },
+  "215_-242": {
+   "explore": 1
+  },
+  "215_-243": {
+   "washrooms": 4,
+   "explore": 3,
+   "speeds": 1
+  },
+  "215_-244": {
+   "washrooms": 4,
+   "explore": 3,
+   "speeds": 4
+  },
+  "215_-245": {
+   "washrooms": 4,
+   "explore": 3,
+   "speeds": 6
+  },
+  "215_-246": {
+   "washrooms": 112,
+   "essentials": 12,
+   "explore": 14,
+   "speeds": 331,
+   "lanes": 67,
+   "hours": 152
+  },
+  "215_-247": {
+   "washrooms": 1,
+   "explore": 2,
+   "speeds": 3
+  },
+  "215_-248": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 5
+  },
+  "215_-249": {
+   "explore": 1,
+   "speeds": 2
+  },
+  "215_-250": {
+   "explore": 2,
+   "speeds": 5
+  },
+  "215_-251": {
+   "explore": 2,
+   "speeds": 2
+  },
+  "215_-252": {
+   "explore": 4
+  },
+  "215_-253": {
+   "washrooms": 1
+  },
+  "215_-254": {
+   "explore": 1
+  },
+  "215_-255": {
+   "explore": 7
+  },
+  "215_-256": {
+   "explore": 6
+  },
+  "215_-257": {
+   "explore": 1
+  },
+  "215_-258": {
+   "washrooms": 1,
+   "explore": 4,
+   "speeds": 1
+  },
+  "215_-260": {
+   "explore": 1
+  },
+  "215_-261": {
+   "explore": 7,
+   "hours": 1
+  },
+  "215_-262": {
+   "explore": 4
+  },
+  "215_-264": {
+   "explore": 1
+  },
+  "215_-266": {
+   "explore": 1
+  },
+  "215_-267": {
+   "explore": 3
+  },
+  "216_-229": {
+   "hours": 12
+  },
+  "216_-231": {
+   "hours": 1
+  },
+  "216_-232": {
+   "hours": 36
+  },
+  "216_-240": {
+   "explore": 2
+  },
+  "216_-241": {
+   "explore": 22
+  },
+  "216_-242": {
+   "explore": 12
+  },
+  "216_-243": {
+   "explore": 2
+  },
+  "216_-244": {
+   "washrooms": 1,
+   "explore": 3
+  },
+  "216_-246": {
+   "washrooms": 11,
+   "explore": 1,
+   "lanes": 1,
+   "hours": 1
+  },
+  "216_-247": {
+   "washrooms": 4
+  },
+  "216_-248": {
+   "washrooms": 3,
+   "essentials": 1,
+   "speeds": 5
+  },
+  "216_-249": {
+   "washrooms": 24,
+   "essentials": 2,
+   "explore": 1,
+   "speeds": 25,
+   "hours": 11
+  },
+  "216_-250": {
+   "washrooms": 23,
+   "essentials": 4,
+   "explore": 18,
+   "speeds": 99,
+   "hours": 3
+  },
+  "216_-251": {
+   "washrooms": 8,
+   "explore": 2,
+   "speeds": 12
+  },
+  "216_-252": {
+   "washrooms": 13,
+   "essentials": 2,
+   "explore": 1,
+   "speeds": 68,
+   "hours": 8
+  },
+  "216_-253": {
+   "explore": 2
+  },
+  "216_-254": {
+   "explore": 14,
+   "speeds": 3
+  },
+  "216_-255": {
+   "explore": 1
+  },
+  "216_-256": {
+   "explore": 8
+  },
+  "216_-257": {
+   "explore": 13,
+   "speeds": 3
+  },
+  "216_-258": {
+   "washrooms": 15,
+   "essentials": 1,
+   "explore": 18,
+   "speeds": 77,
+   "hours": 12
+  },
+  "216_-259": {
+   "explore": 8
+  },
+  "216_-260": {
+   "washrooms": 3,
+   "explore": 6,
+   "speeds": 1
+  },
+  "216_-261": {
+   "washrooms": 10,
+   "explore": 17,
+   "speeds": 53,
+   "hours": 1
+  },
+  "216_-262": {
+   "explore": 4
+  },
+  "216_-264": {
+   "washrooms": 6,
+   "essentials": 2,
+   "explore": 5
+  },
+  "216_-265": {
+   "washrooms": 5,
+   "essentials": 1,
+   "explore": 3,
+   "hours": 2
+  },
+  "216_-266": {
+   "explore": 1
+  },
+  "216_-267": {
+   "explore": 2
+  },
+  "217_-229": {
+   "hours": 1
+  },
+  "217_-230": {
+   "hours": 1
+  },
+  "217_-234": {
+   "hours": 6
+  },
+  "217_-241": {
+   "explore": 14
+  },
+  "217_-242": {
+   "explore": 10
+  },
+  "217_-243": {
+   "explore": 1
+  },
+  "217_-244": {
+   "explore": 3
+  },
+  "217_-245": {
+   "washrooms": 1,
+   "explore": 2,
+   "speeds": 1
+  },
+  "217_-246": {
+   "washrooms": 4,
+   "explore": 2,
+   "hours": 1
+  },
+  "217_-247": {
+   "explore": 1
+  },
+  "217_-248": {
+   "explore": 1
+  },
+  "217_-249": {
+   "washrooms": 4,
+   "explore": 3,
+   "hours": 5
+  },
+  "217_-250": {
+   "explore": 6
+  },
+  "217_-251": {
+   "explore": 3
+  },
+  "217_-252": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 4
+  },
+  "217_-253": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 2
+  },
+  "217_-254": {
+   "washrooms": 14,
+   "explore": 5,
+   "speeds": 88,
+   "hours": 9
+  },
+  "217_-256": {
+   "explore": 37
+  },
+  "217_-257": {
+   "washrooms": 1,
+   "explore": 10
+  },
+  "217_-258": {
+   "washrooms": 35,
+   "essentials": 41,
+   "explore": 15,
+   "speeds": 10,
+   "hours": 2
+  },
+  "217_-259": {
+   "washrooms": 4,
+   "essentials": 1,
+   "explore": 10
+  },
+  "217_-260": {
+   "explore": 3
+  },
+  "217_-261": {
+   "washrooms": 33,
+   "essentials": 4,
+   "explore": 22,
+   "speeds": 37,
+   "lanes": 9,
+   "hours": 18
+  },
+  "217_-262": {
+   "explore": 2
+  },
+  "218_-229": {
+   "hours": 1
+  },
+  "218_-231": {
+   "hours": 3
+  },
+  "218_-241": {
+   "explore": 1,
+   "speeds": 3
+  },
+  "218_-242": {
+   "explore": 5,
+   "speeds": 11
+  },
+  "218_-243": {
+   "explore": 22,
+   "speeds": 3
+  },
+  "218_-244": {
+   "explore": 4
+  },
+  "218_-245": {
+   "explore": 2
+  },
+  "218_-246": {
+   "explore": 1
+  },
+  "218_-249": {
+   "explore": 6
+  },
+  "218_-253": {
+   "washrooms": 2,
+   "essentials": 1,
+   "explore": 3,
+   "speeds": 4
+  },
+  "218_-254": {
+   "washrooms": 3,
+   "explore": 2,
+   "speeds": 1
+  },
+  "218_-255": {
+   "washrooms": 2,
+   "explore": 1,
+   "speeds": 15,
+   "hours": 1
+  },
+  "218_-257": {
+   "washrooms": 1,
+   "explore": 5,
+   "speeds": 18
+  },
+  "218_-258": {
+   "washrooms": 41,
+   "essentials": 3,
+   "explore": 10,
+   "speeds": 13,
+   "lanes": 2,
+   "hours": 38
+  },
+  "218_-259": {
+   "explore": 9
+  },
+  "218_-260": {
+   "explore": 4
+  },
+  "218_-261": {
+   "explore": 8,
+   "speeds": 1,
+   "hours": 1
+  },
+  "218_-262": {
+   "explore": 3
+  },
+  "218_-265": {
+   "explore": 2
+  },
+  "219_-241": {
+   "explore": 2
+  },
+  "219_-242": {
+   "explore": 19,
+   "speeds": 26
+  },
+  "219_-243": {
+   "washrooms": 10,
+   "explore": 29,
+   "speeds": 23
+  },
+  "219_-244": {
+   "washrooms": 1,
+   "explore": 6
+  },
+  "219_-245": {
+   "explore": 6
+  },
+  "219_-246": {
+   "washrooms": 2,
+   "explore": 1
+  },
+  "219_-247": {
+   "explore": 4
+  },
+  "219_-248": {
+   "explore": 1
+  },
+  "219_-249": {
+   "explore": 3
+  },
+  "219_-250": {
+   "explore": 5
+  },
+  "219_-251": {
+   "explore": 3
+  },
+  "219_-252": {
+   "explore": 3
+  },
+  "219_-253": {
+   "washrooms": 3,
+   "hours": 1
+  },
+  "219_-254": {
+   "explore": 11,
+   "speeds": 3
+  },
+  "219_-255": {
+   "washrooms": 21,
+   "essentials": 3,
+   "explore": 5,
+   "speeds": 71,
+   "lanes": 5,
+   "hours": 17
+  },
+  "219_-256": {
+   "explore": 4
+  },
+  "219_-257": {
+   "explore": 11,
+   "speeds": 4
+  },
+  "219_-258": {
+   "washrooms": 1,
+   "explore": 4
+  },
+  "219_-259": {
+   "explore": 9
+  },
+  "219_-260": {
+   "explore": 3
+  },
+  "219_-261": {
+   "explore": 3
+  },
+  "220_-235": {
+   "hours": 12
+  },
+  "220_-236": {
+   "hours": 1
+  },
+  "220_-237": {
+   "hours": 2
+  },
+  "220_-238": {
+   "hours": 148
+  },
+  "220_-239": {
+   "hours": 8
+  },
+  "220_-242": {
+   "washrooms": 4,
+   "essentials": 1,
+   "explore": 11,
+   "speeds": 14,
+   "hours": 2
+  },
+  "220_-243": {
+   "washrooms": 4,
+   "explore": 9,
+   "speeds": 44
+  },
+  "220_-244": {
+   "washrooms": 1,
+   "explore": 15,
+   "speeds": 22
+  },
+  "220_-246": {
+   "washrooms": 3,
+   "speeds": 2
+  },
+  "220_-247": {
+   "speeds": 3
+  },
+  "220_-249": {
+   "explore": 1
+  },
+  "220_-250": {
+   "explore": 1
+  },
+  "220_-251": {
+   "explore": 4
+  },
+  "220_-252": {
+   "explore": 3
+  },
+  "220_-253": {
+   "explore": 4
+  },
+  "220_-255": {
+   "washrooms": 4,
+   "explore": 7,
+   "speeds": 10
+  },
+  "220_-256": {
+   "washrooms": 4,
+   "explore": 5,
+   "speeds": 8,
+   "hours": 3
+  },
+  "220_-257": {
+   "washrooms": 2,
+   "explore": 2,
+   "speeds": 12,
+   "hours": 1
+  },
+  "220_-258": {
+   "washrooms": 1,
+   "explore": 4
+  },
+  "220_-259": {
+   "washrooms": 4,
+   "essentials": 1,
+   "explore": 7,
+   "speeds": 2,
+   "hours": 1
+  },
+  "220_-260": {
+   "washrooms": 2,
+   "explore": 6
+  },
+  "220_-261": {
+   "explore": 2
+  },
+  "220_-264": {
+   "hours": 2
+  },
+  "220_-266": {
+   "hours": 1
+  },
+  "221_-230": {
+   "hours": 19
+  },
+  "221_-231": {
+   "hours": 1
+  },
+  "221_-232": {
+   "hours": 3
+  },
+  "221_-233": {
+   "hours": 12
+  },
+  "221_-238": {
+   "hours": 3
+  },
+  "221_-239": {
+   "hours": 1
+  },
+  "221_-240": {
+   "speeds": 2,
+   "hours": 2
+  },
+  "221_-241": {
+   "explore": 2,
+   "speeds": 7
+  },
+  "221_-242": {
+   "explore": 11,
+   "speeds": 8
+  },
+  "221_-243": {
+   "explore": 8,
+   "speeds": 4
+  },
+  "221_-244": {
+   "explore": 18,
+   "speeds": 8
+  },
+  "221_-246": {
+   "washrooms": 3,
+   "explore": 4,
+   "speeds": 4
+  },
+  "221_-247": {
+   "washrooms": 7,
+   "explore": 9,
+   "speeds": 27,
+   "hours": 6
+  },
+  "221_-249": {
+   "explore": 2
+  },
+  "221_-251": {
+   "explore": 4
+  },
+  "221_-252": {
+   "washrooms": 1,
+   "explore": 4,
+   "hours": 1
+  },
+  "221_-253": {
+   "explore": 3
+  },
+  "221_-254": {
+   "explore": 2
+  },
+  "221_-255": {
+   "explore": 3
+  },
+  "221_-256": {
+   "washrooms": 3,
+   "explore": 13,
+   "speeds": 6,
+   "hours": 2
+  },
+  "221_-257": {
+   "washrooms": 2,
+   "explore": 4,
+   "speeds": 3
+  },
+  "221_-258": {
+   "explore": 4
+  },
+  "221_-259": {
+   "explore": 3
+  },
+  "221_-260": {
+   "explore": 11
+  },
+  "221_-264": {
+   "hours": 19
+  },
+  "221_-267": {
+   "hours": 3
+  },
+  "222_-233": {
+   "hours": 1
+  },
+  "222_-234": {
+   "hours": 2
+  },
+  "222_-235": {
+   "hours": 6
+  },
+  "222_-237": {
+   "hours": 1
+  },
+  "222_-241": {
+   "washrooms": 13,
+   "essentials": 2,
+   "explore": 2,
+   "speeds": 86,
+   "lanes": 19,
+   "hours": 11
+  },
+  "222_-242": {
+   "explore": 1,
+   "speeds": 20
+  },
+  "222_-243": {
+   "washrooms": 2,
+   "explore": 8,
+   "speeds": 20
+  },
+  "222_-244": {
+   "washrooms": 7,
+   "essentials": 1,
+   "explore": 5,
+   "speeds": 39,
+   "lanes": 11,
+   "hours": 9
+  },
+  "222_-245": {
+   "speeds": 10
+  },
+  "222_-246": {
+   "washrooms": 2,
+   "speeds": 11
+  },
+  "222_-249": {
+   "explore": 2,
+   "hours": 1
+  },
+  "222_-250": {
+   "explore": 3
+  },
+  "222_-252": {
+   "explore": 5
+  },
+  "222_-253": {
+   "explore": 3
+  },
+  "222_-254": {
+   "explore": 1
+  },
+  "222_-255": {
+   "explore": 1
+  },
+  "222_-256": {
+   "explore": 4
+  },
+  "222_-257": {
+   "speeds": 3
+  },
+  "222_-258": {
+   "explore": 4,
+   "speeds": 2
+  },
+  "222_-259": {
+   "explore": 5
+  },
+  "222_-260": {
+   "explore": 4
+  },
+  "222_-265": {
+   "hours": 1
+  },
+  "222_-266": {
+   "hours": 1
+  },
+  "222_-267": {
+   "hours": 3
+  },
+  "223_-232": {
+   "hours": 2
+  },
+  "223_-235": {
+   "hours": 1
+  },
+  "223_-236": {
+   "hours": 2
+  },
+  "223_-238": {
+   "hours": 5
+  },
+  "223_-240": {
+   "speeds": 2,
+   "hours": 2
+  },
+  "223_-241": {
+   "washrooms": 18,
+   "essentials": 1,
+   "explore": 4,
+   "speeds": 94,
+   "hours": 19
+  },
+  "223_-242": {
+   "washrooms": 2,
+   "speeds": 51,
+   "hours": 2
+  },
+  "223_-243": {
+   "speeds": 26
+  },
+  "223_-244": {
+   "speeds": 14,
+   "lanes": 3
+  },
+  "223_-245": {
+   "explore": 1
+  },
+  "223_-246": {
+   "explore": 3,
+   "speeds": 3
+  },
+  "223_-247": {
+   "explore": 1
+  },
+  "223_-248": {
+   "explore": 1
+  },
+  "223_-249": {
+   "explore": 1
+  },
+  "223_-250": {
+   "explore": 1
+  },
+  "223_-251": {
+   "speeds": 2
+  },
+  "223_-252": {
+   "explore": 2
+  },
+  "223_-253": {
+   "explore": 5
+  },
+  "223_-254": {
+   "explore": 3
+  },
+  "223_-255": {
+   "explore": 5
+  },
+  "223_-256": {
+   "explore": 2
+  },
+  "223_-258": {
+   "speeds": 1
+  },
+  "223_-259": {
+   "washrooms": 2,
+   "speeds": 4
+  },
+  "223_-260": {
+   "washrooms": 4,
+   "explore": 7,
+   "speeds": 16,
+   "hours": 1
+  },
+  "223_-261": {
+   "washrooms": 1,
+   "explore": 6,
+   "speeds": 15,
+   "hours": 1
+  },
+  "224_-235": {
+   "hours": 17
+  },
+  "224_-236": {
+   "hours": 7
+  },
+  "224_-237": {
+   "hours": 10
+  },
+  "224_-238": {
+   "hours": 1
+  },
+  "224_-240": {
+   "hours": 2
+  },
+  "224_-241": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 17
+  },
+  "224_-242": {
+   "washrooms": 69,
+   "essentials": 5,
+   "explore": 5,
+   "speeds": 343,
+   "lanes": 18,
+   "hours": 45
+  },
+  "224_-243": {
+   "washrooms": 4,
+   "speeds": 37
+  },
+  "224_-244": {
+   "washrooms": 5,
+   "explore": 1,
+   "speeds": 37,
+   "hours": 2
+  },
+  "224_-245": {
+   "explore": 11,
+   "speeds": 31
+  },
+  "224_-246": {
+   "explore": 11
+  },
+  "224_-247": {
+   "explore": 9
+  },
+  "224_-248": {
+   "explore": 2
+  },
+  "224_-249": {
+   "explore": 1,
+   "speeds": 4
+  },
+  "224_-250": {
+   "speeds": 15
+  },
+  "224_-251": {
+   "explore": 1,
+   "speeds": 10
+  },
+  "224_-252": {
+   "explore": 4
+  },
+  "224_-253": {
+   "explore": 4
+  },
+  "224_-254": {
+   "explore": 8
+  },
+  "224_-255": {
+   "explore": 2
+  },
+  "224_-256": {
+   "explore": 1
+  },
+  "224_-257": {
+   "explore": 1
+  },
+  "224_-258": {
+   "explore": 3
+  },
+  "224_-259": {
+   "washrooms": 10,
+   "essentials": 1,
+   "explore": 4,
+   "speeds": 10
+  },
+  "224_-260": {
+   "washrooms": 2,
+   "explore": 19,
+   "speeds": 2
+  },
+  "224_-261": {
+   "washrooms": 1,
+   "explore": 15,
+   "speeds": 1
+  },
+  "224_-262": {
+   "explore": 1
+  },
+  "225_-230": {
+   "hours": 1
+  },
+  "225_-233": {
+   "hours": 1
+  },
+  "225_-239": {
+   "hours": 1
+  },
+  "225_-240": {
+   "speeds": 3
+  },
+  "225_-241": {
+   "speeds": 12,
+   "hours": 1
+  },
+  "225_-242": {
+   "washrooms": 22,
+   "explore": 6,
+   "speeds": 303,
+   "lanes": 6,
+   "hours": 2
+  },
+  "225_-243": {
+   "washrooms": 2,
+   "speeds": 24
+  },
+  "225_-244": {
+   "speeds": 21
+  },
+  "225_-245": {
+   "explore": 2,
+   "speeds": 37
+  },
+  "225_-246": {
+   "speeds": 3
+  },
+  "225_-247": {
+   "explore": 2
+  },
+  "225_-248": {
+   "explore": 1
+  },
+  "225_-249": {
+   "explore": 2,
+   "speeds": 7
+  },
+  "225_-250": {
+   "speeds": 9
+  },
+  "225_-252": {
+   "explore": 1
+  },
+  "225_-253": {
+   "explore": 2
+  },
+  "225_-255": {
+   "explore": 1
+  },
+  "225_-256": {
+   "explore": 3
+  },
+  "225_-257": {
+   "explore": 1
+  },
+  "225_-259": {
+   "washrooms": 2,
+   "explore": 5,
+   "speeds": 5
+  },
+  "225_-260": {
+   "explore": 4
+  },
+  "225_-261": {
+   "explore": 5
+  },
+  "225_-262": {
+   "explore": 13
+  },
+  "225_-263": {
+   "explore": 6
+  },
+  "225_-265": {
+   "hours": 3
+  },
+  "226_-230": {
+   "hours": 1
+  },
+  "226_-231": {
+   "hours": 3
+  },
+  "226_-236": {
+   "hours": 1
+  },
+  "226_-239": {
+   "hours": 1
+  },
+  "226_-240": {
+   "speeds": 3
+  },
+  "226_-241": {
+   "washrooms": 1,
+   "speeds": 33
+  },
+  "226_-242": {
+   "washrooms": 1,
+   "speeds": 29
+  },
+  "226_-243": {
+   "washrooms": 1,
+   "speeds": 22
+  },
+  "226_-244": {
+   "washrooms": 2,
+   "speeds": 61
+  },
+  "226_-245": {
+   "speeds": 24
+  },
+  "226_-246": {
+   "speeds": 2
+  },
+  "226_-247": {
+   "explore": 4
+  },
+  "226_-248": {
+   "explore": 1
+  },
+  "226_-249": {
+   "explore": 2
+  },
+  "226_-250": {
+   "explore": 5,
+   "speeds": 10
+  },
+  "226_-251": {
+   "explore": 3,
+   "speeds": 11
+  },
+  "226_-252": {
+   "explore": 1
+  },
+  "226_-253": {
+   "explore": 3
+  },
+  "226_-254": {
+   "explore": 3
+  },
+  "226_-255": {
+   "explore": 4
+  },
+  "226_-256": {
+   "explore": 1
+  },
+  "226_-257": {
+   "explore": 3
+  },
+  "226_-259": {
+   "speeds": 1
+  },
+  "226_-260": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 5
+  },
+  "226_-261": {
+   "explore": 1
+  },
+  "226_-262": {
+   "explore": 1
+  },
+  "226_-263": {
+   "explore": 16
+  },
+  "226_-264": {
+   "explore": 5
+  },
+  "226_-265": {
+   "washrooms": 1,
+   "explore": 1
+  },
+  "227_-236": {
+   "hours": 4
+  },
+  "227_-242": {
+   "speeds": 3
+  },
+  "227_-243": {
+   "washrooms": 1,
+   "speeds": 12
+  },
+  "227_-244": {
+   "speeds": 25
+  },
+  "227_-245": {
+   "speeds": 53
+  },
+  "227_-247": {
+   "explore": 1
+  },
+  "227_-248": {
+   "explore": 3
+  },
+  "227_-250": {
+   "explore": 4,
+   "speeds": 4
+  },
+  "227_-251": {
+   "explore": 7,
+   "speeds": 1
+  },
+  "227_-252": {
+   "explore": 4
+  },
+  "227_-253": {
+   "explore": 2
+  },
+  "227_-254": {
+   "explore": 4
+  },
+  "227_-255": {
+   "explore": 2
+  },
+  "227_-256": {
+   "explore": 10
+  },
+  "227_-257": {
+   "explore": 13
+  },
+  "227_-258": {
+   "explore": 1
+  },
+  "227_-260": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 6
+  },
+  "227_-261": {
+   "washrooms": 1,
+   "speeds": 4
+  },
+  "227_-263": {
+   "explore": 2
+  },
+  "227_-264": {
+   "explore": 3
+  },
+  "227_-265": {
+   "explore": 2
+  },
+  "227_-266": {
+   "hours": 4
+  },
+  "227_-268": {
+   "hours": 1
+  },
+  "228_-241": {
+   "speeds": 3
+  },
+  "228_-242": {
+   "speeds": 4
+  },
+  "228_-243": {
+   "speeds": 5
+  },
+  "228_-244": {
+   "speeds": 9
+  },
+  "228_-245": {
+   "speeds": 40
+  },
+  "228_-246": {
+   "washrooms": 3,
+   "explore": 1,
+   "speeds": 41
+  },
+  "228_-247": {
+   "explore": 3,
+   "speeds": 1
+  },
+  "228_-248": {
+   "explore": 5
+  },
+  "228_-249": {
+   "explore": 2
+  },
+  "228_-250": {
+   "explore": 2
+  },
+  "228_-251": {
+   "explore": 8
+  },
+  "228_-252": {
+   "explore": 2
+  },
+  "228_-254": {
+   "explore": 8
+  },
+  "228_-255": {
+   "explore": 3
+  },
+  "228_-256": {
+   "explore": 8
+  },
+  "228_-257": {
+   "explore": 1
+  },
+  "228_-258": {
+   "explore": 2
+  },
+  "228_-261": {
+   "explore": 4,
+   "speeds": 4
+  },
+  "228_-262": {
+   "explore": 1
+  },
+  "228_-263": {
+   "explore": 1
+  },
+  "228_-264": {
+   "explore": 7
+  },
+  "228_-265": {
+   "explore": 6
+  },
+  "228_-271": {
+   "hours": 9
+  },
+  "229_-241": {
+   "speeds": 3
+  },
+  "229_-243": {
+   "speeds": 2
+  },
+  "229_-244": {
+   "speeds": 14
+  },
+  "229_-245": {
+   "speeds": 30
+  },
+  "229_-246": {
+   "washrooms": 5,
+   "explore": 4,
+   "speeds": 26
+  },
+  "229_-247": {
+   "explore": 1
+  },
+  "229_-248": {
+   "explore": 8
+  },
+  "229_-249": {
+   "explore": 9
+  },
+  "229_-250": {
+   "explore": 1
+  },
+  "229_-251": {
+   "explore": 4
+  },
+  "229_-252": {
+   "explore": 7
+  },
+  "229_-253": {
+   "explore": 2
+  },
+  "229_-254": {
+   "explore": 10
+  },
+  "229_-255": {
+   "explore": 5
+  },
+  "229_-256": {
+   "explore": 2
+  },
+  "229_-257": {
+   "explore": 3
+  },
+  "229_-258": {
+   "explore": 1
+  },
+  "229_-261": {
+   "washrooms": 2,
+   "explore": 7,
+   "speeds": 5
+  },
+  "229_-262": {
+   "explore": 2
+  },
+  "229_-263": {
+   "explore": 4
+  },
+  "229_-264": {
+   "explore": 11
+  },
+  "229_-265": {
+   "explore": 6
+  },
+  "229_-266": {
+   "explore": 1
+  },
+  "229_-270": {
+   "hours": 1
+  },
+  "230_-240": {
+   "speeds": 1
+  },
+  "230_-241": {
+   "speeds": 3
+  },
+  "230_-243": {
+   "speeds": 1
+  },
+  "230_-244": {
+   "speeds": 2
+  },
+  "230_-245": {
+   "speeds": 1
+  },
+  "230_-246": {
+   "washrooms": 2,
+   "speeds": 19
+  },
+  "230_-247": {
+   "explore": 1,
+   "speeds": 2
+  },
+  "230_-248": {
+   "explore": 2
+  },
+  "230_-250": {
+   "explore": 3
+  },
+  "230_-251": {
+   "explore": 7
+  },
+  "230_-252": {
+   "explore": 10
+  },
+  "230_-253": {
+   "explore": 7
+  },
+  "230_-254": {
+   "explore": 3
+  },
+  "230_-255": {
+   "explore": 5
+  },
+  "230_-256": {
+   "explore": 2
+  },
+  "230_-257": {
+   "explore": 1
+  },
+  "230_-258": {
+   "explore": 2
+  },
+  "230_-259": {
+   "explore": 1
+  },
+  "230_-260": {
+   "explore": 2,
+   "speeds": 1
+  },
+  "230_-261": {
+   "washrooms": 3,
+   "speeds": 2
+  },
+  "230_-262": {
+   "explore": 2
+  },
+  "230_-263": {
+   "explore": 1
+  },
+  "230_-264": {
+   "explore": 10
+  },
+  "230_-266": {
+   "explore": 3
+  },
+  "231_-235": {
+   "hours": 1
+  },
+  "231_-241": {
+   "speeds": 2
+  },
+  "231_-244": {
+   "speeds": 1
+  },
+  "231_-246": {
+   "explore": 2,
+   "speeds": 1
+  },
+  "231_-249": {
+   "explore": 1
+  },
+  "231_-250": {
+   "explore": 15
+  },
+  "231_-251": {
+   "explore": 11
+  },
+  "231_-252": {
+   "explore": 3
+  },
+  "231_-253": {
+   "explore": 8
+  },
+  "231_-254": {
+   "explore": 1
+  },
+  "231_-259": {
+   "explore": 4
+  },
+  "231_-260": {
+   "washrooms": 1,
+   "explore": 4,
+   "speeds": 2,
+   "hours": 1
+  },
+  "231_-261": {
+   "washrooms": 3,
+   "explore": 4,
+   "speeds": 2
+  },
+  "231_-263": {
+   "washrooms": 1,
+   "explore": 8,
+   "hours": 1
+  },
+  "231_-264": {
+   "explore": 5
+  },
+  "231_-265": {
+   "explore": 1
+  },
+  "231_-266": {
+   "explore": 2
+  },
+  "231_-271": {
+   "hours": 1
+  },
+  "231_-273": {
+   "hours": 1
+  },
+  "232_-233": {
+   "hours": 7
+  },
+  "232_-245": {
+   "explore": 1
+  },
+  "232_-246": {
+   "speeds": 5,
+   "hours": 1
+  },
+  "232_-249": {
+   "explore": 1
+  },
+  "232_-250": {
+   "explore": 12
+  },
+  "232_-251": {
+   "explore": 1
+  },
+  "232_-253": {
+   "explore": 5
+  },
+  "232_-255": {
+   "explore": 1
+  },
+  "232_-257": {
+   "explore": 1
+  },
+  "232_-259": {
+   "explore": 1
+  },
+  "232_-260": {
+   "explore": 2,
+   "speeds": 4
+  },
+  "232_-261": {
+   "speeds": 1
+  },
+  "232_-262": {
+   "washrooms": 1,
+   "explore": 1
+  },
+  "232_-264": {
+   "explore": 1
+  },
+  "232_-265": {
+   "explore": 3
+  },
+  "232_-267": {
+   "explore": 4
+  },
+  "232_-271": {
+   "hours": 1
+  },
+  "232_-273": {
+   "hours": 1
+  },
+  "233_-230": {
+   "hours": 1
+  },
+  "233_-233": {
+   "hours": 2
+  },
+  "233_-236": {
+   "hours": 1
+  },
+  "233_-240": {
+   "speeds": 1
+  },
+  "233_-241": {
+   "speeds": 1
+  },
+  "233_-245": {
+   "hours": 1
+  },
+  "233_-246": {
+   "speeds": 1
+  },
+  "233_-250": {
+   "explore": 38
+  },
+  "233_-251": {
+   "explore": 12
+  },
+  "233_-253": {
+   "explore": 1
+  },
+  "233_-254": {
+   "explore": 6
+  },
+  "233_-258": {
+   "explore": 2
+  },
+  "233_-260": {
+   "washrooms": 1,
+   "explore": 2,
+   "speeds": 3,
+   "hours": 1
+  },
+  "233_-261": {
+   "explore": 2,
+   "speeds": 3
+  },
+  "233_-263": {
+   "explore": 2
+  },
+  "233_-264": {
+   "explore": 1
+  },
+  "233_-265": {
+   "explore": 3
+  },
+  "233_-266": {
+   "explore": 3
+  },
+  "233_-267": {
+   "explore": 5
+  },
+  "233_-269": {
+   "hours": 13
+  },
+  "233_-270": {
+   "hours": 29
+  },
+  "233_-272": {
+   "hours": 1
+  },
+  "234_-235": {
+   "hours": 16
+  },
+  "234_-238": {
+   "hours": 1
+  },
+  "234_-239": {
+   "hours": 2
+  },
+  "234_-243": {
+   "speeds": 1
+  },
+  "234_-244": {
+   "speeds": 1
+  },
+  "234_-245": {
+   "speeds": 1
+  },
+  "234_-246": {
+   "washrooms": 2,
+   "speeds": 4
+  },
+  "234_-248": {
+   "washrooms": 3,
+   "explore": 3,
+   "speeds": 2
+  },
+  "234_-249": {
+   "speeds": 8
+  },
+  "234_-250": {
+   "washrooms": 3,
+   "explore": 3,
+   "speeds": 7
+  },
+  "234_-251": {
+   "explore": 5
+  },
+  "234_-252": {
+   "explore": 1
+  },
+  "234_-253": {
+   "explore": 1
+  },
+  "234_-254": {
+   "explore": 6
+  },
+  "234_-255": {
+   "explore": 4
+  },
+  "234_-256": {
+   "explore": 1
+  },
+  "234_-261": {
+   "washrooms": 1,
+   "explore": 3,
+   "speeds": 5
+  },
+  "234_-264": {
+   "explore": 1
+  },
+  "234_-265": {
+   "explore": 2
+  },
+  "234_-266": {
+   "explore": 3
+  },
+  "234_-267": {
+   "explore": 8
+  },
+  "234_-268": {
+   "explore": 12
+  },
+  "235_-243": {
+   "speeds": 4
+  },
+  "235_-244": {
+   "speeds": 2
+  },
+  "235_-245": {
+   "speeds": 3
+  },
+  "235_-246": {
+   "washrooms": 11,
+   "essentials": 1,
+   "explore": 1,
+   "speeds": 41,
+   "lanes": 2,
+   "hours": 6
+  },
+  "235_-247": {
+   "speeds": 1
+  },
+  "235_-248": {
+   "speeds": 5
+  },
+  "235_-250": {
+   "explore": 1,
+   "speeds": 1
+  },
+  "235_-251": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 19,
+   "hours": 1
+  },
+  "235_-252": {
+   "explore": 5,
+   "speeds": 5,
+   "hours": 1
+  },
+  "235_-253": {
+   "explore": 1
+  },
+  "235_-254": {
+   "explore": 1
+  },
+  "235_-255": {
+   "explore": 4
+  },
+  "235_-256": {
+   "explore": 4
+  },
+  "235_-259": {
+   "explore": 1
+  },
+  "235_-260": {
+   "explore": 6,
+   "speeds": 5
+  },
+  "235_-261": {
+   "washrooms": 2,
+   "explore": 9,
+   "speeds": 1
+  },
+  "235_-263": {
+   "explore": 3
+  },
+  "235_-265": {
+   "explore": 1
+  },
+  "235_-266": {
+   "explore": 3
+  },
+  "235_-267": {
+   "explore": 14
+  },
+  "235_-268": {
+   "explore": 6
+  },
+  "235_-269": {
+   "explore": 12
+  },
+  "235_-275": {
+   "explore": 5
+  },
+  "235_-276": {
+   "explore": 1
+  },
+  "236_-236": {
+   "hours": 1
+  },
+  "236_-238": {
+   "hours": 1
+  },
+  "236_-244": {
+   "speeds": 3
+  },
+  "236_-247": {
+   "washrooms": 2
+  },
+  "236_-251": {
+   "explore": 2
+  },
+  "236_-252": {
+   "explore": 2,
+   "speeds": 6
+  },
+  "236_-254": {
+   "explore": 3
+  },
+  "236_-255": {
+   "explore": 2
+  },
+  "236_-256": {
+   "explore": 1
+  },
+  "236_-258": {
+   "explore": 1
+  },
+  "236_-259": {
+   "explore": 3
+  },
+  "236_-260": {
+   "washrooms": 2,
+   "explore": 2,
+   "speeds": 4
+  },
+  "236_-261": {
+   "explore": 1
+  },
+  "236_-262": {
+   "explore": 2
+  },
+  "236_-263": {
+   "explore": 3
+  },
+  "236_-266": {
+   "explore": 2
+  },
+  "236_-267": {
+   "explore": 5
+  },
+  "236_-268": {
+   "explore": 5
+  },
+  "236_-269": {
+   "explore": 7
+  },
+  "236_-270": {
+   "explore": 6
+  },
+  "236_-271": {
+   "hours": 2
+  },
+  "236_-274": {
+   "explore": 5
+  },
+  "236_-275": {
+   "explore": 3
+  },
+  "236_-276": {
+   "explore": 4
+  },
+  "237_-252": {
+   "explore": 2,
+   "speeds": 2
+  },
+  "237_-253": {
+   "washrooms": 15,
+   "essentials": 1,
+   "explore": 4,
+   "speeds": 5
+  },
+  "237_-254": {
+   "explore": 2
+  },
+  "237_-255": {
+   "explore": 1
+  },
+  "237_-259": {
+   "washrooms": 3,
+   "explore": 2,
+   "speeds": 3,
+   "hours": 1
+  },
+  "237_-260": {
+   "explore": 1,
+   "speeds": 2
+  },
+  "237_-264": {
+   "explore": 2
+  },
+  "237_-265": {
+   "explore": 1
+  },
+  "237_-266": {
+   "explore": 3
+  },
+  "237_-267": {
+   "explore": 4
+  },
+  "237_-268": {
+   "explore": 6
+  },
+  "237_-269": {
+   "explore": 10
+  },
+  "237_-270": {
+   "explore": 2
+  },
+  "237_-271": {
+   "explore": 5,
+   "hours": 4
+  },
+  "237_-273": {
+   "explore": 14,
+   "speeds": 7
+  },
+  "238_-248": {
+   "explore": 1
+  },
+  "238_-252": {
+   "explore": 1
+  },
+  "238_-253": {
+   "explore": 1,
+   "speeds": 3
+  },
+  "238_-254": {
+   "speeds": 5
+  },
+  "238_-255": {
+   "speeds": 1
+  },
+  "238_-256": {
+   "explore": 1
+  },
+  "238_-257": {
+   "explore": 2
+  },
+  "238_-259": {
+   "washrooms": 1,
+   "speeds": 3
+  },
+  "238_-260": {
+   "explore": 1
+  },
+  "238_-261": {
+   "explore": 1
+  },
+  "238_-263": {
+   "explore": 1
+  },
+  "238_-265": {
+   "explore": 1
+  },
+  "238_-266": {
+   "explore": 5
+  },
+  "238_-267": {
+   "explore": 11
+  },
+  "238_-268": {
+   "washrooms": 5,
+   "explore": 12,
+   "speeds": 1,
+   "hours": 1
+  },
+  "238_-269": {
+   "explore": 10
+  },
+  "238_-270": {
+   "explore": 4,
+   "speeds": 1
+  },
+  "238_-271": {
+   "washrooms": 3,
+   "explore": 21,
+   "speeds": 14
+  },
+  "238_-272": {
+   "explore": 4
+  },
+  "238_-273": {
+   "explore": 8,
+   "speeds": 3
+  },
+  "238_-274": {
+   "washrooms": 2,
+   "explore": 4,
+   "speeds": 3
+  },
+  "238_-275": {
+   "explore": 1
+  },
+  "238_-280": {
+   "hours": 2
+  },
+  "239_-250": {
+   "explore": 1
+  },
+  "239_-251": {
+   "explore": 2
+  },
+  "239_-255": {
+   "explore": 2,
+   "speeds": 1
+  },
+  "239_-256": {
+   "explore": 1,
+   "speeds": 6
+  },
+  "239_-257": {
+   "washrooms": 1,
+   "explore": 1,
+   "speeds": 3,
+   "hours": 1
+  },
+  "239_-258": {
+   "speeds": 1
+  },
+  "239_-259": {
+   "washrooms": 1,
+   "speeds": 6
+  },
+  "239_-260": {
+   "explore": 1
+  },
+  "239_-262": {
+   "explore": 2
+  },
+  "239_-263": {
+   "washrooms": 2,
+   "speeds": 4
+  },
+  "239_-264": {
+   "explore": 1,
+   "speeds": 5
+  },
+  "239_-265": {
+   "washrooms": 3,
+   "explore": 1,
+   "speeds": 1
+  },
+  "239_-266": {
+   "explore": 3
+  },
+  "239_-267": {
+   "explore": 5
+  },
+  "239_-268": {
+   "washrooms": 1,
+   "explore": 7,
+   "speeds": 1
+  },
+  "239_-269": {
+   "explore": 10
+  },
+  "239_-270": {
+   "washrooms": 2,
+   "explore": 10,
+   "speeds": 1
+  },
+  "239_-271": {
+   "washrooms": 1,
+   "explore": 4
+  },
+  "239_-272": {
+   "explore": 1
+  },
+  "239_-273": {
+   "explore": 3
+  },
+  "239_-274": {
+   "explore": 4,
+   "speeds": 8
+  },
+  "239_-275": {
+   "explore": 1
+  },
+  "239_-276": {
+   "explore": 1
+  },
+  "239_-278": {
+   "explore": 5
+  },
+  "239_-279": {
+   "explore": 1
+  },
+  "240_-247": {
+   "hours": 1
+  },
+  "240_-256": {
+   "speeds": 10
+  },
+  "240_-258": {
+   "washrooms": 2,
+   "speeds": 3,
+   "hours": 2
+  },
+  "240_-259": {
+   "speeds": 3
+  },
+  "240_-262": {
+   "speeds": 1
+  },
+  "240_-263": {
+   "speeds": 4
+  },
+  "240_-265": {
+   "speeds": 1
+  },
+  "240_-266": {
+   "hours": 1
+  },
+  "240_-268": {
+   "washrooms": 1,
+   "speeds": 2
+  },
+  "240_-270": {
+   "explore": 2,
+   "speeds": 3,
+   "hours": 1
+  },
+  "240_-273": {
+   "explore": 1
+  },
+  "240_-274": {
+   "speeds": 1
+  },
+  "240_-279": {
+   "explore": 1
+  },
+  "240_-280": {
+   "explore": 1
+  },
+  "240_-282": {
+   "explore": 1
+  },
+  "241_-279": {
+   "explore": 2
+  },
+  "241_-280": {
+   "explore": 1
+  },
+  "241_-281": {
+   "explore": 1
+  },
+  "241_-282": {
+   "explore": 2
+  },
+  "241_-283": {
+   "explore": 1
+  }
+ }
+}
